@@ -1,0 +1,54 @@
+/* ── Page principale ───────────────────────────────── */
+#mainTitle {
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+}
+
+#contentBox {
+    background-color: grey;
+    color: white;
+    padding: 10px 20px;
+}
+
+.articles {
+    display: flex;
+    gap: 10px;
+    background-color: grey;
+    color: white;
+    padding: 0px 40px;
+}
+
+/* ── Articles ───────────────────────────────────────── */
+#topTitle {
+    background-color: brown;
+    padding: 10px 20px;
+    color: white;
+}
+
+.subTitle {
+    background-color: blueviolet;
+    padding: 10px 30px;
+    color: white;
+}
+
+.paragraph {
+    padding: 10px 50px;
+}
+
+.source {
+    padding: 0px 50px;
+    font-style: italic;
+    color: #555;
+}
+
+.downPage {
+    display: flex;
+    gap: 10px;
+    background-color: grey;
+    padding: 10px 20px;
+}
+
+.downPage a {
+    color: white;
+}
